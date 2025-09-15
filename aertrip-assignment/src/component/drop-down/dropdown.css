@@ -1,0 +1,239 @@
+.dropdown {
+  position: relative;
+}
+
+.dropdown.MuiFormControl-fullWidth {
+  width: 100%;
+}
+
+.dropdown-container {
+  border-radius: 8px;
+}
+
+.dropdown-container:hover {
+  color: #000;
+  background-color: #f5f5f5;
+}
+
+.dropdown-container .MuiSelect-select {
+  font-size: 13px !important;
+  font-weight: 500;
+  padding: 8px !important;
+  padding-left: 8px !important;
+  padding-right: 24px !important;
+}
+
+.dropdown-container .MuiSelect-icon {
+  font-size: 16px !important;
+}
+
+/* Render value styles */
+.option-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.option-label.default {
+  font-size: 13px;
+}
+
+.option-label.circular {
+  font-size: 14px;
+}
+
+.option-sublabel.default {
+  font-size: 12px;
+  color: #999;
+}
+
+.option-sublabel.circular {
+  font-size: 12px;
+  color: inherit;
+  opacity: 0.7;
+}
+
+.circular-value {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.circular-arrow {
+  font-size: 16px;
+}
+
+/* Circular preset styles */
+.dropdown--circular .dropdown-container--circular {
+  background: #f5f5f5;
+  border-radius: 32px;
+  padding: 8px 16px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+
+.dropdown--circular .dropdown-container--circular:hover {
+  background: #eeeeee;
+  border-color: #d0d0d0;
+}
+
+.dropdown--circular .dropdown-container--circular .MuiSelect-select {
+  padding: 0 !important;
+  border: none;
+  min-height: unset !important;
+  color: #333 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+}
+
+.dropdown--circular .dropdown-container--circular .MuiSelect-select:focus {
+  background-color: transparent;
+}
+
+.dropdown--circular .dropdown-container--circular:before,
+.dropdown--circular .dropdown-container--circular:after {
+  display: none;
+}
+
+.dropdown--circular .dropdown-container--circular.Mui-focused {
+  background: #eeeeee;
+}
+
+.dropdown--circular .dropdown-container--circular .MuiOutlinedInput-notchedOutline {
+  border: none;
+}
+
+.dropdown--circular .dropdown-container--circular:hover .MuiOutlinedInput-notchedOutline {
+  border: none;
+}
+
+.dropdown--circular .dropdown-container--circular.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border: none;
+  box-shadow: none;
+}
+
+.dropdown-menu-list {
+  padding: 8px 0;
+}
+
+.dropdown-menu-item {
+  font-size: 16px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-start;
+  justify-content: start !important;
+}
+
+.menu-item-sublabel {
+  font-size: 12px;
+  color: #999;
+}
+
+/* Title container styles */
+.dropdown-title-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: #fff;
+}
+
+.dropdown-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.dropdown-close-btn {
+  padding: 4px;
+}
+
+.dropdown-close-icon {
+  font-size: 16px;
+}
+
+/* Enhanced Menu styles */
+.MuiPaper-root.MuiMenu-paper {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  margin-top: 8px;
+  width: 300px;
+  min-height: 120px;
+  overflow-y: scroll; 
+  scrollbar-width: none; 
+  -ms-overflow-style: none;   
+
+}
+
+.MuiPaper-root.MuiMenu-paper .MuiList-root {
+  padding: 12px 0;
+}
+
+.MuiPaper-root.MuiMenu-paper .MuiMenuItem-root {
+  padding: 14px 20px;
+  transition: all 0.2s ease;
+  color: #333;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.MuiPaper-root.MuiMenu-paper .MuiMenuItem-root:hover {
+  background-color: #f8f9fa;
+  color: #000;
+}
+
+.MuiPaper-root.MuiMenu-paper .MuiMenuItem-root.Mui-selected {
+  background-color: #e8f5e8;
+  color: #2e7d2e;
+  font-weight: 500;
+}
+
+.MuiPaper-root.MuiMenu-paper .MuiMenuItem-root.Mui-selected::after {
+  content: '✓';
+  position: absolute;
+  right: 20px;
+  font-size: 16px;
+  color: #2e7d2e;
+  font-weight: bold;
+}
+
+.MuiPaper-root.MuiMenu-paper .MuiMenuItem-root.Mui-selected:hover {
+  background-color: #d4edda;
+}
+
+/* Divider between menu items */
+.MuiPaper-root.MuiMenu-paper .MuiMenuItem-root:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 20px;
+  right: 20px;
+  height: 1px;
+  background-color: #f5f5f5;
+}
+
+@media (max-width: 768px) {
+  .dropdown {
+    width: 100%;
+  }
+  
+  .MuiPaper-root.MuiMenu-paper {
+    min-width: 200px;
+    margin-top: 4px;
+  }
+  
+  .MuiPaper-root.MuiMenu-paper .MuiMenuItem-root {
+    padding: 12px 16px;
+    font-size: 14px;
+    min-height: 44px;
+  }
+}

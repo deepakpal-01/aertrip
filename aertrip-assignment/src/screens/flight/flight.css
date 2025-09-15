@@ -1,0 +1,23 @@
+.flight-screen {
+  padding: 20px 14%;
+}
+
+.flight-screen__container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+
+.flight-screen__count {
+  color: #666;
+  font-size: 14px;
+  margin: 16px 0;
+  font-weight: 400;
+}
+
+.flight-screen__count-number {
+  font-weight: 600;
+  color: #333;
+}

@@ -1,0 +1,149 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 40px;
+  background: #00c19d;
+  backdrop-filter: blur(10px);
+}
+
+.navbar__left {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  text-decoration: none;
+  height: 40px;
+}
+
+.navbar__logo:hover {
+  color: white;
+}
+
+.navbar__logo-image {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.navbar__logo-icon {
+  width: 32px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.navbar__center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar__menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 40px;
+}
+
+.navbar__item {
+  position: relative;
+}
+
+.navbar__item.active .navbar__link {
+  color: white;
+  background-color: #3ed7bbfc;
+  padding: 8px 16px;
+  border-radius: 16px;
+}
+
+.navbar__link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  padding: 8px 0;
+  transition: color 0.3s ease;
+}
+
+.navbar__link:hover {
+  color: white;
+}
+
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  color: white;
+  font-size: 14px;
+}
+
+.navbar__support-text {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.navbar__user-menu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  transition: background 0.3s ease;
+}
+
+.navbar__user-menu:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.navbar__user-icon {
+  font-size: 16px;
+}
+
+.navbar__icon {
+  font-size: 18px !important;
+  align-self: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+  
+  .navbar__menu {
+    gap: 20px;
+  }
+  
+  .navbar__right {
+    gap: 12px;
+  }
+  
+  .navbar__icon-item {
+    width: 36px;
+    height: 36px;
+    padding: 8px;
+  }
+  
+  .navbar__icon {
+    font-size: 18px !important;
+  }
+}

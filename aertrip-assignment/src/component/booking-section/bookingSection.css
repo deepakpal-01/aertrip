@@ -1,0 +1,133 @@
+.booking-section {
+  padding: 6px 14%;
+  margin: 0 auto;
+  background: white;
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(135deg, #008a6b 0%, #e2ecea 100%) 1;
+  box-shadow: 0 4px 12px rgba(0, 138, 107, 0.08);
+}
+
+.booking-section__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-section__dropdown-options {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.booking-section__dropdown-item {
+  position: relative;
+}
+
+.booking-section__recent-searches {
+  position: relative;
+}
+
+.booking-section__dropdown {
+  min-width: 120px;
+}
+
+.booking-section__dropdown .dropdown-container .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+.booking-section__dropdown .dropdown-container:hover .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+}
+
+.booking-section__dropdown .dropdown-container.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.booking-section__form {
+  background: white;
+  padding: 12px 6px 16px 6px;
+}
+
+.booking-section__input-group {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.booking-section__swap-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 8px;
+}
+
+.booking-section__swap-button svg {
+  color: #666;
+  font-size: 20px;
+}
+
+.booking-section__depart-input {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.booking-section__search-button {
+  background: linear-gradient(135deg, #20b2aa, #32cd32);
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 8px;
+  min-width: 120px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .booking-section {
+    padding: 15px 20px;
+  }
+  
+  .booking-section__header {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+  
+  .booking-section__dropdown-options {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .booking-section__input-group {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+  
+  .booking-section__swap-button {
+    align-self: center;
+    margin: 10px 0;
+  }
+  
+  .booking-section__depart-input {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .booking-section__search-button {
+    width: 100%;
+    margin-top: 10px;
+  }
+}

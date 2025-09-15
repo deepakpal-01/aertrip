@@ -1,0 +1,278 @@
+.flight-result {
+  width: 100%;
+}
+
+.flight-result__container {
+  width: 100%;
+}
+
+.flight-result__card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  width: 95%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e0e0e0;
+}
+
+.flight-result__info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  gap: 20px;
+}
+
+.flight-result__airline-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 120px;
+}
+
+.flight-result__airline-logo {
+  width: 40px;
+  height: 40px;
+  background-color: #0066cc;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flight-result__airline-icon {
+  color: white;
+  font-size: 20px;
+  transform: rotate(45deg);
+}
+
+.flight-result__airline-name {
+  font-weight: 600;
+  color: #333;
+  font-size: 16px;
+}
+
+.flight-result__route-section {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  justify-content: space-between;
+  margin: 0 20px;
+}
+
+.flight-result__departure-section,
+.flight-result__arrival-section {
+  text-align: center;
+  min-width: 80px;
+}
+
+.flight-result__time {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.flight-result__airport {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.flight-result__path {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  margin: 0 20px;
+}
+
+.flight-result__duration {
+  font-size: 12px;
+  color: #28a745;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.flight-result__path-line {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+.flight-result__path-dots {
+  flex: 1;
+  height: 2px;
+  background: repeating-linear-gradient(
+    to right,
+    #ccc 0px,
+    #ccc 4px,
+    transparent 4px,
+    transparent 8px
+  );
+}
+
+.flight-result__airplane-icon {
+  margin: 0 10px;
+  font-size: 16px;
+  color: #666;
+}
+
+.flight-result__price-section {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  min-width: 120px;
+}
+
+.flight-result__price {
+  font-size: 20px;
+  font-weight: 700;
+  color: #28a745;
+}
+
+.flight-result__view-fares-btn {
+  background-color: transparent;
+  border: 1px solid #28a745;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #28a745;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.flight-result__view-fares-btn:hover {
+  background-color: #28a745;
+  color: white;
+}
+
+.flight-result__more-options {
+  color: #666;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.flight-result__bottom-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 6px;
+}
+
+.flight-result__left-info {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.flight-result__right-info {
+  display: flex;
+  align-items: center;
+}
+
+.flight-result__rating,
+.flight-result__baggage,
+.flight-result__wheelchair {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #666;
+}
+
+.flight-result__rating-icon {
+  font-size: 14px;
+}
+
+.flight-result__baggage-icon {
+  font-size: 14px;
+}
+
+.flight-result__wheelchair-icon {
+  font-size: 14px;
+  color: #ff6b6b;
+}
+
+.flight-result__rating-value,
+.flight-result__baggage-text,
+.flight-result__wheelchair-count {
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .flight-result__container {
+    padding: 10px;
+  }
+
+  .flight-result__info {
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+  }
+
+  .flight-result__route-section {
+    flex-direction: column;
+    margin: 10px 0;
+    gap: 10px;
+  }
+
+  .flight-result__airline-section {
+    justify-content: center;
+  }
+
+  .flight-result__departure-section,
+  .flight-result__arrival-section {
+    text-align: center;
+  }
+
+  .flight-result__path {
+    margin: 10px 0;
+  }
+
+  .flight-result__price-section {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .flight-result__bottom-info {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .flight-result__left-info {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .flight-result__card {
+    padding: 15px;
+  }
+
+  .flight-result__info {
+    gap: 10px;
+  }
+
+  .flight-result__route-section {
+    gap: 8px;
+  }
+
+  .flight-result__time {
+    font-size: 16px;
+  }
+
+  .flight-result__price {
+    font-size: 18px;
+  }
+
+  .flight-result__left-info {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
